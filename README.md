@@ -1,5 +1,7 @@
 # LineageOS 20 (Android 13) for the Galaxy Tab Active2 LTE (SM-T395) — OC edition
 
+[![Support me on Ko-fi](https://img.shields.io/badge/Support%20me-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white&style=for-the-badge)](https://ko-fi.com/ttabouch12)
+
 Unofficial LineageOS 20 for `gtactive2lte`, tuned for speed on the Exynos 7870, with a tested
 CPU/GPU overclock, a built-in **Performance** app and a long list of hardware fixes.
 
@@ -254,3 +256,10 @@ and stereo test apps (built with `javac` + `d8` + `aapt2`, see `apps/*/build.sh`
 - Stock firmware T395JXSDCUJ1 (TUR) from [SamFw](https://samfw.com) for blobs and the PIT
 
 Use at your own risk. Overclocking can make a device unstable; nothing here changes the bootloader.
+
+## ☕ Support
+
+This project is free and always will be. If it saved you time, or gave an old device a second life,
+you can buy me a coffee. It's completely optional: stars, bug reports and pull requests help just as much.
+
+<a href="https://ko-fi.com/ttabouch12"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support me on Ko-fi" height="36"></a>
