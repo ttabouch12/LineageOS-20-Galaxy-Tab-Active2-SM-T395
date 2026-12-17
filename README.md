@@ -1,16 +1,24 @@
-# LineageOS 20 (Android 13) for the Galaxy Tab Active2 LTE (SM-T395) — OC edition
+# LineageOS 20 (Android 13) for the Galaxy Tab Active2: LTE (SM-T395) and Wi-Fi (SM-T390) — OC edition
 
 [![Support me on Ko-fi](https://img.shields.io/badge/Support%20me-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white&style=for-the-badge)](https://ko-fi.com/ttabouch12)
 
-Unofficial LineageOS 20 for `gtactive2lte`, tuned for speed on the Exynos 7870, with a tested
+Unofficial LineageOS 20 for the LTE `gtactive2lte` (SM-T395) and, experimentally, the Wi-Fi `gtactive2wifi` (SM-T390), tuned for speed on the Exynos 7870, with a tested
 CPU/GPU overclock, a built-in **Performance** app and a long list of hardware fixes.
 
-**Download:** see [Releases](../../releases) → latest `lineage-20.0-20261116-gtactive2lte-OC5.zip` (+ `.md5sum`).
+**Download:** see [Releases](../../releases) → latest `lineage-20.0-20261217-gtactive2lte-OC5-r2.zip` (+ `.md5sum`). One zip for both models.
+
+**How to install:** [INSTALL.md](INSTALL.md) (TWRP, clean install, Magisk, updating, SM-T390 notes). TWRP: [TWRP 3.7.0_9-0](https://github.com/ttabouch12/TWRP_GTA2LTE/releases/tag/v3.7.0_9-0-gtactive2lte).
 
 > Also for this tablet: **[postmarketOS port](https://github.com/ttabouch12/postmarketOS-Galaxy-Tab-Active2-SM-T395)** (mainline Linux, experimental).
-> Stock firmware to go back: [SamFw](https://samfw.com/firmware/SM-T395) (flash with Odin).
+> Stock firmware to go back: SamFw [SM-T395](https://samfw.com/firmware/SM-T395) / [SM-T390](https://samfw.com/firmware/SM-T390) (flash with Odin).
 
-## OC5 (2026-11-16) — kernel, scheduler and toolchain deep-tune
+## OC5-r2 (2026-12-17) — Wi-Fi model, TWRP install fix, apps compiled
+
+- **SM-T390 (Wi-Fi) support, experimental:** the installer detects the T390, turns off the modem services and marks the system as having no radio. Untested on a T390 so far: follow the [T390 steps](INSTALL.md#sm-t390-wi-fi-experimental) and report back.
+- **Installs on TWRP 3.7.0:** the OC5 zip's updater stopped with `signal: 6` / `__next_prime overflow`. r2 writes the images directly, after checking the partition sizes.
+- **Apps are compiled again:** OC5 set `dalvik.vm.dex2oat-Xmx` to 1024m, so the app compiler couldn't start and every installed app ran uncompiled. Now 512m: Chrome cold start 3.97 s → 1.75 s.
+- Same OC5 system, vendor and kernel otherwise. Coming from OC5: flash over it, no wipe.
+
 
 **Results vs OC4** (same automated test: launcher/Settings/shade gfxinfo + TikTok 12-swipe feed):
 
