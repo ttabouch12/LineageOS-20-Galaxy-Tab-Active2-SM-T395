@@ -5,7 +5,7 @@
 Unofficial LineageOS 20 for the LTE `gtactive2lte` (SM-T395) and, experimentally, the Wi-Fi `gtactive2wifi` (SM-T390), tuned for speed on the Exynos 7870, with a tested
 CPU/GPU overclock, a built-in **Performance** app and a long list of hardware fixes.
 
-**Download:** see [Releases](../../releases) → latest `lineage-20.0-20261217-gtactive2lte-OC5-r2.zip` (+ `.md5sum`). One zip for both models.
+**Download:** OC5-r2 is withdrawn: its zip writes nothing in TWRP and leaves a bootloop after a wipe. A fixed build for both models is being tested and will be in [Releases](../../releases).
 
 **How to install:** [INSTALL.md](INSTALL.md) (TWRP, clean install, Magisk, updating, SM-T390 notes). TWRP: [TWRP 3.7.0_9-0](https://github.com/ttabouch12/TWRP_GTA2LTE/releases/tag/v3.7.0_9-0-gtactive2lte).
 
