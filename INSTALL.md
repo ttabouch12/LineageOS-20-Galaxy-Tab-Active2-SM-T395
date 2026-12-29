@@ -1,5 +1,7 @@
 # Installing LineageOS 20 OC5-r2 on the Galaxy Tab Active2 (SM-T395, experimental SM-T390)
 
+> **OC5-r2 is withdrawn (29 Dec 2026).** The zip says "Done" but writes nothing, so the tablet bootloops after a wipe. Don't install it. A fixed build is being tested and will be posted in Releases; the steps below are for that build.
+
 ## Before you start
 - Made for the LTE model, SM-T395 (gtactive2lte). The Wi-Fi SM-T390 is **experimental and untested**: read the SM-T390 section first.
 - A clean install erases everything on the tablet. Back up first.
